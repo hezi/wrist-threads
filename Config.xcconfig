@@ -1,0 +1,9 @@
+// Default build settings for WristThreads.
+// Copy Local.xcconfig.example to Local.xcconfig (gitignored) to configure your
+// Apple Developer Team ID and bundle identifier without modifying tracked files.
+
+DEVELOPMENT_TEAM =
+APP_BUNDLE_ID = com.example.wristthreads
+OTA_HOST =
+
+#include? "Local.xcconfig"

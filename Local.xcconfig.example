@@ -1,0 +1,9 @@
+// Copy this file to Local.xcconfig (gitignored) and fill in your own values.
+// Leave DEVELOPMENT_TEAM empty if you prefer selecting your team in Xcode's
+// Signing & Capabilities tab.
+
+DEVELOPMENT_TEAM = YOUR_TEAM_ID
+APP_BUNDLE_ID = com.yourname.wristthreads
+
+// Optional: host/path (without https://) for self-hosted OTA updates via deploy-ota.sh
+// OTA_HOST = example.com/wristthreads

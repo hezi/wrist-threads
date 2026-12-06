@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171923"/>
+      <stop offset="100%" stop-color="#090a0f"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- Subtle watch bezel ring -->
+  <rect x="136" y="136" width="752" height="752" rx="188" fill="#0d0f17" stroke="#2c3144" stroke-width="22"/>
+  <!-- Three tactile thread pills (Needs you, Running, Ready) -->
+  <rect x="234" y="268" width="556" height="132" rx="66" fill="#2b2112" stroke="url(#amber)" stroke-width="14"/>
+  <circle cx="308" cy="334" r="30" fill="url(#amber)"/>
+  <rect x="372" y="314" width="320" height="40" rx="20" fill="#fef3c7"/>
+
+  <rect x="234" y="446" width="556" height="132" rx="66" fill="#10241d" stroke="url(#green)" stroke-width="14"/>
+  <circle cx="308" cy="512" r="30" fill="url(#green)"/>
+  <rect x="372" y="492" width="256" height="40" rx="20" fill="#d1fae5"/>
+
+  <rect x="234" y="624" width="556" height="132" rx="66" fill="#101f2e" stroke="url(#cyan)" stroke-width="14"/>
+  <circle cx="308" cy="690" r="30" fill="url(#cyan)"/>
+  <rect x="372" y="670" width="290" height="40" rx="20" fill="#e0f2fe"/>
+</svg>
